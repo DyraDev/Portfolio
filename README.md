@@ -1,6 +1,6 @@
 # Muhamad Nadira Fabyansyah (`@DyraDev`) · Portfolio & FiSi Application Dossier
 
-Personal portfolio and technical dossier for **Muhamad Nadira Fabyansyah** (`dyradevs.cv`), focused on **Network & Systems Administration** (Linux Server, Windows Server, Cisco IOS) and supporting **Backend Development**, built for German *Ausbildungsbetriebe* (*Fachinformatiker für Systemintegration / FiSi*), technical recruiters, and freelance engagements.
+Personal portfolio and technical dossier for **Muhamad Nadira Fabyansyah** (`dyradev.cv`), focused on **Network & Systems Administration** (Linux Server, Windows Server, Cisco IOS) and supporting **Backend Development**, built for German *Ausbildungsbetriebe* (*Fachinformatiker für Systemintegration / FiSi*), technical recruiters, and freelance engagements.
 
 ## Highlights
 
@@ -32,17 +32,17 @@ npm run build    # Type-check (tsc -b) and output production bundle to dist/
 npm run preview  # Preview the production dist/ bundle locally
 ```
 
-### Deployment (GitHub Pages with Custom Domain `dyradevs.cv`)
+### Deployment (GitHub Pages with Custom Domain `dyradev.cv`)
 
-The repository includes an automated GitHub Actions workflow (`.github/workflows/deploy-pages.yml`) and `public/CNAME` (`dyradevs.cv`) for zero-maintenance static deployment:
+The repository includes an automated GitHub Actions workflow (`.github/workflows/deploy-pages.yml`) and `public/CNAME` (`dyradev.cv`) for zero-maintenance static deployment:
 
 1. Push the repository to GitHub on the `main` branch.
 2. Open **Settings > Pages > Build and deployment** in your repository and set **Source** to **GitHub Actions**.
-3. At your DNS provider, point apex domain `dyradevs.cv` to GitHub Pages `A` records (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`), and optionally add a `www` `CNAME` record pointing to `dyradev.github.io`.
+3. At your DNS provider, point apex domain `dyradev.cv` to GitHub Pages `A` records (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`), and optionally add a `www` `CNAME` record pointing to `dyradev.github.io`.
 4. After DNS resolves, enable **Enforce HTTPS** in **Settings > Pages**.
 5. To deploy on a project subpath without a custom domain (for example `https://dyradev.github.io/portfolio/`), remove `public/CNAME` and set `VITE_BASE_PATH: /portfolio/` in `.github/workflows/deploy-pages.yml`. All local assets automatically resolve via `import.meta.env.BASE_URL`.
 
-- **Direct Application Links:** Share `https://dyradevs.cv/?lang=de` in German *Ausbildung* applications to open directly in German regardless of the recipient's browser settings.
+- **Direct Application Links:** Share `https://dyradev.cv/?lang=de` in German *Ausbildung* applications to open directly in German regardless of the recipient's browser settings.
 
 ---
 
@@ -55,12 +55,12 @@ All editable content is isolated under `src/content/` so updates never require t
   workflows/
     deploy-pages.yml      # Automated GitHub Pages build & deploy on push to main
 public/
-  CNAME                   # Keeps custom domain (dyradevs.cv) bound on every Pages deploy
+  CNAME                   # Keeps custom domain (dyradev.cv) bound on every Pages deploy
   me.webp                 # Optimized WebP portrait photo
   og-image.png            # 1200x630 OpenGraph social preview card
   favicon.svg             # Geometric monogram favicon
   robots.txt              # Crawler rules
-  sitemap.xml             # Sitemap for dyradevs.cv
+  sitemap.xml             # Sitemap for dyradev.cv
   cv/                     # Drop official EN/DE PDF resumes here
   certificates/           # Drop verified certificate PDFs or scans here
 src/

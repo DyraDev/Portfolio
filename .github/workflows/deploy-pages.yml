@@ -37,7 +37,7 @@ jobs:
 
       - name: Build static site
         env:
-          # Relative './' works on both dyradev.github.io/Portfolio/ and custom domain dyradevs.cv.
+          # Relative './' works on both dyradev.github.io/Portfolio/ and custom domain dyradev.cv.
           VITE_BASE_PATH: ./
         run: npm run build
 

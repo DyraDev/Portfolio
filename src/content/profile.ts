@@ -10,8 +10,8 @@ export const PROFILE = {
   monogram: 'MNF',
   githubUsername: 'DyraDev',
   email: 'dyradeveloper@gmail.com',
-  websiteUrl: 'https://dyradevs.cv',
-  websiteDisplay: 'dyradevs.cv',
+  websiteUrl: 'https://dyradev.cv',
+  websiteDisplay: 'dyradev.cv',
   locationBase: 'Tangerang, Indonesia',
   school: 'SMKN 8 Kab. Tangerang',
   majorCode: 'TJKT / TKJ',
@@ -48,8 +48,8 @@ export const PROFILE = {
     {
       id: 'website',
       label: 'Domain',
-      handle: 'dyradevs.cv',
-      url: 'https://dyradevs.cv',
+      handle: 'dyradev.cv',
+      url: 'https://dyradev.cv',
     },
     {
       id: 'linkedin',
