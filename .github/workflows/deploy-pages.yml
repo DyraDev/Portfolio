@@ -37,9 +37,8 @@ jobs:
 
       - name: Build static site
         env:
-          # Custom domain (dyradevs.cv) uses root '/'.
-          # If deploying to a subpath without custom domain, set '/<repo-name>/'.
-          VITE_BASE_PATH: /
+          # Relative './' works on both dyradev.github.io/Portfolio/ and custom domain dyradevs.cv.
+          VITE_BASE_PATH: ./
         run: npm run build
 
       - name: Configure GitHub Pages
